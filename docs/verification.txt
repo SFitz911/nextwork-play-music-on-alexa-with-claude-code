@@ -1,0 +1,5 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python tests/e2e.py | tail -1 | grep -q 'ALEXA MOCK OK' && echo ALEXA OK
+
+ALEXA OK
+
+[exit code 0]

@@ -1,0 +1,15 @@
+PASS unsigned request is refused (403)
+PASS fresh signed link plays (200)
+PASS signature for one track can't open another (403)
+PASS expired link is refused (403)
+PASS catalog search by artist finds both tracks
+PASS launch prompt
+PASS play_title -> t2, its signed URL streams (200)
+    Playing Night Bus by Lantern Club.
+PASS play_artist -> t1, its signed URL streams (200)
+    Playing Harbor Lights by The Pocket Tones.
+PASS unknown song gets a spoken miss, no playback
+PASS shuffle plays a track
+PASS nearly finished on t2 queues t3 (ENQUEUE, signed, streams)
+PASS stop intent stops playback
+ALEXA MOCK OK

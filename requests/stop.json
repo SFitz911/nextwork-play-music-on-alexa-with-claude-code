@@ -1,0 +1,10 @@
+{
+ "version": "1.0",
+ "request": {
+  "type": "IntentRequest",
+  "requestId": "req-AMAZON.StopIntent",
+  "intent": {
+   "name": "AMAZON.StopIntent"
+  }
+ }
+}

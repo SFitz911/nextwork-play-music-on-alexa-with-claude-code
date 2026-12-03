@@ -1,0 +1,10 @@
+{
+ "version": "1.0",
+ "request": {
+  "type": "IntentRequest",
+  "requestId": "req-ShuffleIntent",
+  "intent": {
+   "name": "ShuffleIntent"
+  }
+ }
+}

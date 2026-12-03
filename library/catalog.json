@@ -1,0 +1,20 @@
+[
+ {
+  "id": "t1",
+  "title": "Harbor Lights",
+  "artist": "The Pocket Tones",
+  "file": "t1.wav"
+ },
+ {
+  "id": "t2",
+  "title": "Night Bus",
+  "artist": "Lantern Club",
+  "file": "t2.wav"
+ },
+ {
+  "id": "t3",
+  "title": "Paper Kites",
+  "artist": "The Pocket Tones",
+  "file": "t3.wav"
+ }
+]

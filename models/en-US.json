@@ -1,0 +1,53 @@
+{
+ "interactionModel": {
+  "languageModel": {
+   "invocationName": "pocket radio",
+   "intents": [
+    {
+     "name": "PlaySongIntent",
+     "slots": [
+      {
+       "name": "query",
+       "type": "AMAZON.SearchQuery"
+      }
+     ],
+     "samples": [
+      "play {query}",
+      "put on {query}",
+      "play something by {query}",
+      "I want to hear {query}"
+     ]
+    },
+    {
+     "name": "ShuffleIntent",
+     "samples": [
+      "shuffle",
+      "shuffle my music",
+      "play anything",
+      "surprise me"
+     ]
+    },
+    {
+     "name": "AMAZON.PauseIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.ResumeIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.StopIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.CancelIntent",
+     "samples": []
+    },
+    {
+     "name": "AMAZON.HelpIntent",
+     "samples": []
+    }
+   ]
+  }
+ }
+}

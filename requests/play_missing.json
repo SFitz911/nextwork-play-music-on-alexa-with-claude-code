@@ -1,0 +1,16 @@
+{
+ "version": "1.0",
+ "request": {
+  "type": "IntentRequest",
+  "requestId": "req-PlaySongIntent",
+  "intent": {
+   "name": "PlaySongIntent",
+   "slots": {
+    "query": {
+     "name": "query",
+     "value": "bohemian rhapsody"
+    }
+   }
+  }
+ }
+}

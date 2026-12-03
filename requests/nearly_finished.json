@@ -1,0 +1,8 @@
+{
+ "version": "1.0",
+ "request": {
+  "type": "AudioPlayer.PlaybackNearlyFinished",
+  "requestId": "req-nf",
+  "token": "t2"
+ }
+}

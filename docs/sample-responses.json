@@ -1,0 +1,138 @@
+{
+ "launch": {
+  "version": "1.0",
+  "response": {
+   "outputSpeech": {
+    "type": "PlainText",
+    "text": "Ask for a song by title or artist, or say shuffle."
+   },
+   "shouldEndSession": false
+  }
+ },
+ "play_title": {
+  "version": "1.0",
+  "response": {
+   "directives": [
+    {
+     "type": "AudioPlayer.Play",
+     "playBehavior": "REPLACE_ALL",
+     "audioItem": {
+      "stream": {
+       "token": "t2",
+       "url": "http://127.0.0.1:5190/t/t2.wav?exp=1796290985&sig=f03d1d4b5fa916793c44aee5addfe29e1f65c6b02dec6a691cf32e0cfa743eb4",
+       "offsetInMilliseconds": 0
+      },
+      "metadata": {
+       "title": "Night Bus",
+       "subtitle": "Lantern Club"
+      }
+     }
+    }
+   ],
+   "shouldEndSession": true,
+   "outputSpeech": {
+    "type": "PlainText",
+    "text": "Playing Night Bus by Lantern Club."
+   }
+  }
+ },
+ "play_artist": {
+  "version": "1.0",
+  "response": {
+   "directives": [
+    {
+     "type": "AudioPlayer.Play",
+     "playBehavior": "REPLACE_ALL",
+     "audioItem": {
+      "stream": {
+       "token": "t1",
+       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796290985&sig=99cfb7f512fab8670cbb516af4f1b01eae688219a924f4b328bbba54a0907f26",
+       "offsetInMilliseconds": 0
+      },
+      "metadata": {
+       "title": "Harbor Lights",
+       "subtitle": "The Pocket Tones"
+      }
+     }
+    }
+   ],
+   "shouldEndSession": true,
+   "outputSpeech": {
+    "type": "PlainText",
+    "text": "Playing Harbor Lights by The Pocket Tones."
+   }
+  }
+ },
+ "play_missing": {
+  "version": "1.0",
+  "response": {
+   "outputSpeech": {
+    "type": "PlainText",
+    "text": "I couldn't find bohemian rhapsody in your library."
+   },
+   "shouldEndSession": false
+  }
+ },
+ "shuffle": {
+  "version": "1.0",
+  "response": {
+   "directives": [
+    {
+     "type": "AudioPlayer.Play",
+     "playBehavior": "REPLACE_ALL",
+     "audioItem": {
+      "stream": {
+       "token": "t1",
+       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796290985&sig=99cfb7f512fab8670cbb516af4f1b01eae688219a924f4b328bbba54a0907f26",
+       "offsetInMilliseconds": 0
+      },
+      "metadata": {
+       "title": "Harbor Lights",
+       "subtitle": "The Pocket Tones"
+      }
+     }
+    }
+   ],
+   "shouldEndSession": true,
+   "outputSpeech": {
+    "type": "PlainText",
+    "text": "Shuffling. Here's Harbor Lights."
+   }
+  }
+ },
+ "nearly_finished": {
+  "version": "1.0",
+  "response": {
+   "directives": [
+    {
+     "type": "AudioPlayer.Play",
+     "playBehavior": "ENQUEUE",
+     "audioItem": {
+      "stream": {
+       "token": "t1",
+       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796290985&sig=99cfb7f512fab8670cbb516af4f1b01eae688219a924f4b328bbba54a0907f26",
+       "offsetInMilliseconds": 0,
+       "expectedPreviousToken": "t2"
+      },
+      "metadata": {
+       "title": "Harbor Lights",
+       "subtitle": "The Pocket Tones"
+      }
+     }
+    }
+   ],
+   "shouldEndSession": true
+  }
+ },
+ "stop": {
+  "version": "1.0",
+  "response": {
+   "directives": [
+    {
+     "type": "AudioPlayer.Stop"
+    }
+   ],
+   "shouldEndSession": true
+  }
+ }
+}
