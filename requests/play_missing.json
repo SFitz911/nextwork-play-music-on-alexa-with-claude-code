@@ -2,9 +2,9 @@
  "version": "1.0",
  "request": {
   "type": "IntentRequest",
-  "requestId": "req-PlaySongIntent",
+  "requestId": "req-PlayTrackIntent",
   "intent": {
-   "name": "PlaySongIntent",
+   "name": "PlayTrackIntent",
    "slots": {
     "query": {
      "name": "query",

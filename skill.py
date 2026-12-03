@@ -20,7 +20,7 @@ def handle(event, rng=random):
     if t == "LaunchRequest": return say("Ask for a song by title or artist, or say shuffle.")
     if t == "IntentRequest":
         name = req["intent"]["name"]; slots = {k: v.get("value") for k, v in req["intent"].get("slots", {}).items()}
-        if name == "PlaySongIntent":
+        if name == "PlayTrackIntent":
             hits = search(slots.get("query"))
             if not hits: return say(f"I couldn't find {slots.get('query')} in your library.")
             return play(hits[0], speech=f"Playing {hits[0]['title']} by {hits[0]['artist']}.")

@@ -4,7 +4,7 @@
    "invocationName": "pocket radio",
    "intents": [
     {
-     "name": "PlaySongIntent",
+     "name": "PlayTrackIntent",
      "slots": [
       {
        "name": "query",

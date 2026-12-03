@@ -19,7 +19,7 @@
      "audioItem": {
       "stream": {
        "token": "t2",
-       "url": "http://127.0.0.1:5190/t/t2.wav?exp=1796290985&sig=f03d1d4b5fa916793c44aee5addfe29e1f65c6b02dec6a691cf32e0cfa743eb4",
+       "url": "http://127.0.0.1:5190/t/t2.wav?exp=1796291006&sig=84b14460db98a5b2e97106df812e8d7bf44a4b3e0e221f92d5793820085d919c",
        "offsetInMilliseconds": 0
       },
       "metadata": {
@@ -46,7 +46,7 @@
      "audioItem": {
       "stream": {
        "token": "t1",
-       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796290985&sig=99cfb7f512fab8670cbb516af4f1b01eae688219a924f4b328bbba54a0907f26",
+       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796291006&sig=af068ac51e436777ef33ff63b8ec4294f3cd705d1c1854c7fa5786133088e1dc",
        "offsetInMilliseconds": 0
       },
       "metadata": {
@@ -83,7 +83,7 @@
      "audioItem": {
       "stream": {
        "token": "t1",
-       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796290985&sig=99cfb7f512fab8670cbb516af4f1b01eae688219a924f4b328bbba54a0907f26",
+       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796291006&sig=af068ac51e436777ef33ff63b8ec4294f3cd705d1c1854c7fa5786133088e1dc",
        "offsetInMilliseconds": 0
       },
       "metadata": {
@@ -110,7 +110,7 @@
      "audioItem": {
       "stream": {
        "token": "t1",
-       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796290985&sig=99cfb7f512fab8670cbb516af4f1b01eae688219a924f4b328bbba54a0907f26",
+       "url": "http://127.0.0.1:5190/t/t1.wav?exp=1796291006&sig=af068ac51e436777ef33ff63b8ec4294f3cd705d1c1854c7fa5786133088e1dc",
        "offsetInMilliseconds": 0,
        "expectedPreviousToken": "t2"
       },

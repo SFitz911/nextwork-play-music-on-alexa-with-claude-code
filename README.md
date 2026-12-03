@@ -23,7 +23,7 @@ Python, Flask, HMAC signed URLs, Alexa Skills Kit request/response JSON, AudioPl
 
 - `make_tracks.py`: makes three short tone tracks I own and `library/catalog.json` (title and artist).
 - `library_server.py`: the private library. `/t/<file>` needs `exp` and `sig` (HMAC-SHA256 with a key from the `LIB_KEY` environment variable); anything else gets 403.
-- `skill.py`: the voice-skill handler. Launch, PlaySongIntent (title or artist search), ShuffleIntent, Stop, and AudioPlayer.PlaybackNearlyFinished for auto-queue.
+- `skill.py`: the voice-skill handler. Launch, PlayTrackIntent (title or artist search), ShuffleIntent, Stop, and AudioPlayer.PlaybackNearlyFinished for auto-queue.
 - `models/en-US.json`: my interaction model (invocation name, intents, sample utterances).
 - `requests/*.json`: mock Alexa requests. `tests/e2e.py` runs everything with a throwaway key; `docs/e2e-run.txt` and `docs/sample-responses.json` hold the results.
 
